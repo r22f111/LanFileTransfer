@@ -1,0 +1,24 @@
+LanFileTransfer
+===============
+
+Copyright (c) 2026 LanFileTransfer contributors
+Licensed under the MIT License (see LICENSE).
+
+Third-party components
+----------------------
+
+AntdUI 2.4.19
+    WinForms implementation of the Ant Design language, used for the window
+    chrome, buttons, inputs and progress bar.
+    Copyright (c) Tom
+    Licensed under the Apache License, Version 2.0.
+    https://gitee.com/AntdUI/AntdUI
+    A copy of the license is available at https://www.apache.org/licenses/LICENSE-2.0
+
+.NET / Windows Forms
+    Microsoft .NET Framework and Windows Forms runtime assemblies are consumed
+    as framework references, not redistributed by this repository.
+
+Fonts
+    The UI asks Windows for "Microsoft YaHei UI", "Segoe UI" and "Consolas".
+    No font files are bundled.
