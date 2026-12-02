@@ -5,6 +5,10 @@
 [![.NET](https://img.shields.io/badge/.NET-Framework%204.8-512BD4.svg)](https://dotnet.microsoft.com/)
 [![platform](https://img.shields.io/badge/platform-Windows%207%2B-0078D4.svg)](#系统要求)
 
+<p align="center">
+  <img src="docs/screenshot.png" alt="LanFileTransfer 主界面" width="760">
+</p>
+
 **同一个局域网里，把文件从一台 Windows 甩到另一台。** 不登录、不上云、不装客户端依赖——双击 exe，接收端一开，发送端填个 IP 就发。
 
 用于「两台电脑连着同一个路由器 / 同一个热点 / 一根网线直连」的场景：宿舍互传电影、办公室给同事发安装包、笔记本和台式机对拷、虚拟机与宿主机之间搬运。
